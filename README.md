@@ -2,8 +2,6 @@
 
 A powerful, local-first video and audio transcription tool powered by **OpenAI Whisper** and **Google Gemini**. It automatically converts long video/audio files into text, generates multi-format transcripts (TXT, SRT, VTT, Markdown), and provides professional AI-generated summaries.
 
-![STT Tool UI](https://via.placeholder.com/800x450?text=STT+Transcription+Tool+Preview)
-
 ## ✨ Features
 
 - **Multi-Format Support**: Process MP4, MOV, AVI, MP3, WAV, M4A, and more.
